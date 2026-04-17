@@ -1,0 +1,50 @@
+{
+  "name": "rapid-indexer",
+  "version": "1.0.0",
+  "description": "Instant link indexer and website indexing API. Submit URLs to trigger Googlebot crawls in seconds, check index status, and run AI traffic campaigns. The fastest website indexer for SEO.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "instant-link-indexer",
+    "instant-website-indexer",
+    "google-indexer",
+    "backlink-indexer",
+    "rapid-indexer",
+    "seo",
+    "google-indexing",
+    "index-checker",
+    "bulk-indexing",
+    "seo-api",
+    "googlebot",
+    "link-indexing",
+    "google-index-checker",
+    "seo-tools",
+    "url-indexing",
+    "search-engine-optimization",
+    "website-indexing",
+    "backlinks"
+  ],
+  "author": "Rapid Indexer <support@rapid-indexer.com> (https://rapid-indexer.com)",
+  "license": "MIT",
+  "homepage": "https://rapid-indexer.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/backlinkz-io/rapid-indexer-sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/backlinkz-io/rapid-indexer-sdk/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
